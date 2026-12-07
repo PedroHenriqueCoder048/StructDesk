@@ -64,7 +64,12 @@ precisamos pensar no Big(O) em que aquela tarefa executa em certa operação , u
 - **\* Lista encadeada:** considerando operações no início.
 - **\*\* Hash Table:** complexidade média.
 
-## 5. Objetivo acadêmico
+
+## 5. Método de engenharia de software aplicado
+
+<p>Nesse projeto decidir implementar o método Test Drive Development (TDD) devido ser mais simples para implementação e testes unitários de cada parte do código</p>
+
+## 6. Objetivo acadêmico
 
 <p>O objetivo será implementar os conhecimento adquiridos no curso e ver como a implementação pode ser feita por baixo dos panos no dia a dia</p>
 
