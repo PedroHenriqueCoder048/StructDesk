@@ -1,6 +1,7 @@
 from fastapi import APIRouter,Form
-from ..models.user import User,Departament,Position
-from ..database.config import FileDatabase
+from models.models import User,Departament,Position
+from schemas.schemas import CreateUser
+from database.config import FileDatabase
 
 database = FileDatabase("users",User)
 
@@ -10,20 +11,16 @@ user = APIRouter(
 
 @user.post("/")
 async def create_user(
-    id:int = Form(),
-    name:str = Form(),
-    age:int = Form(),
-    departament: Departament= Form(),
-    position:Position = Form()
-    ):
 
-    user = User(
-        id=id,
-        name= name,
-        age=age,
-        departament=departament,
-        position=position
-    )
+    user = CreateUser()):
+
+    # user = User(
+    #     id=id,
+    #     name= name,
+    #     age=age,
+    #     departament=departament,
+    #     position=position
+    # )
 
     return user
 

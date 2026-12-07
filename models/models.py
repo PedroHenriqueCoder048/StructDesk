@@ -1,17 +1,18 @@
 from enum import Enum
 from pydantic import BaseModel
 
-class Departament(str,Enum):
-    TI = "TI"
-    RH = "RH"
-    FINANCEIRO = "Financeiro"
-
 class Position(str,Enum):
     ESTAGIARIO ="Estagiário"
     ANALISA="Analista"
     SUPERVIDOR = "Supervisor"
     GERENTE="Gerente"
     DIRETOR= "Diretor"
+
+class Departament(str,Enum):
+    TI = "TI"
+    RH = "RH"
+    FINANCEIRO = "Financeiro"
+
 
 class User(BaseModel):
     id:int 
